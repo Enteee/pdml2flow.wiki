@@ -7,8 +7,8 @@ This project contains a [mechanism for easy system wide unit testing](https://gi
 ```shell
 system_unit_test
 ├── args    # Command line arguments
-├── skip    # If present skip this test
-├── stderr  # Expected stderr
+├── skip    # (optional) If present skip this test
+├── stderr  # (optional) Expected stderr
 ├── stdin   # Stdin data
 └── stdout  # Expected stdout
 ```
