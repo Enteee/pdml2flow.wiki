@@ -8,5 +8,5 @@ I tried submitting 1.0 to PyPi but I got a HTTP 500, probably because they were 
 4. Create pull request to develop
 
 ## (New user) How do I submit a bug report?
-1. Try the experienced users way.
+1. Try the experienced users way
 2. If this didn't work: open a [new issue](https://github.com/Enteee/pdml2flow/issues/new)
