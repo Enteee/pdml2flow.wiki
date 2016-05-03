@@ -16,4 +16,7 @@ If the skipfile is not present each directory is assembled to a test which imple
 ```shell
 $ { cat stdin | pdml2flow $(cat args) 2>&3 | diff - stdout; } 3>&1 1>&2 | diff - stderr
 ```
-Note that diff comparing stdout respects that object attributes might occur in a different order.
+Note that diff comparing stdout respects that object attributes might occur in a different order. Keep the following things in mind when writing a system unit test:
+* The test should be minimal. This means your test should contain the least amount of information in order to do what you want. Every line spared is a good thing!
+* Anonymize personal data
+* One test should only cover one aspect
