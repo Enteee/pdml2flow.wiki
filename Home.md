@@ -5,7 +5,7 @@ I tried submitting 1.0 to PyPi but I got a HTTP 500, probably because they were 
 1. Make sure that your bug wasn't already fixed in the develop branch
 2. Fork the project
 3. Write a [[unit test which reproduces the bug|unit-test]]
-4. Create pull request to develop
+4. Create a pull request to develop
 
 ## (New user) How do I submit a bug report?
 1. Try the experienced users way
