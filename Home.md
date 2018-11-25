@@ -1,7 +1,3 @@
-# Releases
-* [1.1](1.1)
-* [3.0](3.0)
-
 # Plugins
 * [pdml2flow-gui](https://github.com/Enteee/pdml2flow-gui): Graphical user interface for pdml2flow 
 * [pdml2flow-elasticsearch](https://github.com/Enteee/pdml2flow-elasticsearch):  Saves pdml2flow output in elasticsearch
